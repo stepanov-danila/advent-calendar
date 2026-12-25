@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#231416"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" href="./icon-192.png"><link rel="stylesheet" href="./style.css">
+<title>24 маленьких чудес</title>
+</head><body>
+<main>
+<header><span class="eyebrow"><span aria-hidden="true">✦</span> ТОЛЬКО ДЛЯ ТЕБЯ</span><span class="edition" id="edition">ADVENT / 24</span></header>
+<section class="hero"><div class="ornament" aria-hidden="true">✧</div><p class="kicker" id="period">ДЕКАБРЬ</p><h1>24 маленьких<br><em>чуда</em></h1><p class="sub">Каждый день — маленький повод улыбнуться. Открывай по одному окошку и собирай моменты, которые останутся с нами.</p>
+<div class="progress-label"><span>ТВОИ ОТКРЫТИЯ</span><strong id="count">0 / 24</strong></div><div class="progress-track" role="progressbar" aria-label="Открытые подарки" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0"><div id="bar"></div></div>
+<p class="next" id="next"></p></section>
+<section class="calendar-section" aria-label="Адвент-календарь"><div class="section-head"><h2>Окошки</h2><span>✦ &nbsp; 01 — 24</span></div><div id="calendar" class="calendar"></div></section>
+<footer>С любовью <span aria-hidden="true">♡</span><br><button class="install" id="install" type="button">Добавить на экран домой</button><p class="help" id="install-help" hidden>На iPhone: открой в Safari, нажми «Поделиться» и «На экран Домой».</p></footer>
+</main>
+<dialog id="gift"><button class="close" aria-label="Закрыть" type="button">×</button><div class="gift-detail"><span class="gift-symbol" aria-hidden="true">✧</span><p class="kicker" id="gift-day"></p><h2 id="gift-title"></h2><p id="gift-text"></p><button class="done" type="button">С любовью ♡</button></div></dialog>
+<script type="module" src="./app.mjs"></script>
+</body></html>
